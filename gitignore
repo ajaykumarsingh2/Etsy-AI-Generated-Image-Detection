@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+# data and large artifacts
+data/
+images/
+*.zip
+*.keras
+*.h5
+submission.csv
